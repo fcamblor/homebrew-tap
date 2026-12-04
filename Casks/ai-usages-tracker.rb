@@ -1,6 +1,6 @@
 cask "ai-usages-tracker" do
-  version "0.8.2"
-  sha256 "a601851a7a63e9c481169bf32e5d89717c2389ed7a2d28ac92984487d63befc7"
+  version "0.8.3"
+  sha256 "5e877a77843353ee3502b4a8bb3ebec732107f91aa72026d4100cad8f7fe3634"
 
   url "https://github.com/fcamblor/mac-ai-trackers/releases/download/v#{version}/AI-Usages-Tracker.zip"
   name "AI Usages Tracker"

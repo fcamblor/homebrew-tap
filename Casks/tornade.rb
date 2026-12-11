@@ -1,6 +1,6 @@
 cask "tornade" do
-  version "0.1.2"
-  sha256 "b57e31fabaa9d09b43ae350d723027c0f8094b002e830761cbf03812c774ded1"
+  version "0.1.3"
+  sha256 "356e20af03cea78d7add11f0679b7d11262825406bc1c038e6cd2c4632dec853"
 
   url "https://github.com/fcamblor/homebrew-tap/releases/download/tornade-v#{version}/Tornade_v#{version}_macos-arm64.app.zip"
   name "Tornade"

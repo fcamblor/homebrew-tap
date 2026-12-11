@@ -14,6 +14,7 @@ brew install --cask ai-usages-tracker
 | Cask | Description |
 |------|-------------|
 | `ai-usages-tracker` | Menu bar app tracking AI tool usage (Claude, Codex, etc.) |
+| `tornade` | Local-first Agentic Development Environment (Apple Silicon) |
 
 ## Available formulas
 

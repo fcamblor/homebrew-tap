@@ -16,9 +16,11 @@ cask "tornade" do
 
   # Ad-hoc signed, not notarized (no paid Developer account): macOS blocks the quarantined
   # app. Running `brew install` is the user's explicit opt-in, so the quarantine is lifted.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Tornade.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/Tornade.app"],
+        writable_paths: ["Tornade.app"],
+        writable_base:  :appdir
   end
 
   zap trash: "~/Library/Application Support/dev.ade.app"

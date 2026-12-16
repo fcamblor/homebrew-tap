@@ -1,6 +1,6 @@
 cask "tornade" do
-  version "0.1.3"
-  sha256 "356e20af03cea78d7add11f0679b7d11262825406bc1c038e6cd2c4632dec853"
+  version "0.2.0"
+  sha256 "5010a7af424670145d0d5e57b6b8f0f5e1d78916443793302205a0b5a635f78e"
 
   url "https://github.com/fcamblor/homebrew-tap/releases/download/tornade-v#{version}/Tornade_v#{version}_macos-arm64.app.zip"
   name "Tornade"
@@ -16,11 +16,9 @@ cask "tornade" do
 
   # Ad-hoc signed, not notarized (no paid Developer account): macOS blocks the quarantined
   # app. Running `brew install` is the user's explicit opt-in, so the quarantine is lifted.
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/Tornade.app"],
-        writable_paths: ["Tornade.app"],
-        writable_base:  :appdir
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Tornade.app"]
   end
 
   zap trash: "~/Library/Application Support/dev.ade.app"
